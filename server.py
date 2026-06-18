@@ -9,8 +9,8 @@ from email.utils import formatdate
 
 PORT = 8000
 LOG_FILE = "access.log"
-DISCORD_WEBHOOK = ("https://discord.com/api/webhooks/1398083193265062020/OL-nBYHkOjSi8Nf50TJ9vA4UTyT6dhNcSTlF6vc4B-UEgmf8nHtnvMzj7DGd8iLiZDjt")  # Add your Discord webhook URL here
-PIXEL_PATH = "/tracking_pixel.gif"
+DISCORD_WEBHOOK = https://discord.com/api/webhooks/1517278570769154250/QPG6RgqihajFaCHQ9cla_HCcYtNPvkRH1cxsorBxZKBLIiOA4T9e_mhK1ji4ZLzRk7WZ
+PIXEL_PATH = https://media.tenor.com/bkl4kbX9g8EAAAAe/speedddd.png
 PIXEL_DATA = b'GIF89a\x01\x00\x01\x00\x80\x00\x00\xff\xff\xff\x00\x00\x00!\xf9\x04\x01\x00\x00\x00\x00,\x00\x00\x00\x00\x01\x00\x01\x00\x00\x02\x02D\x01\x00;'
 
 class TrackingHandler(BaseHTTPRequestHandler):
